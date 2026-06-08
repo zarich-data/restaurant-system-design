@@ -1,156 +1,156 @@
 restaurant_id,item_id,name,category,price,ingredients,is_vegetarian,spice_level
-REST-ACC-001,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.69,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
-REST-ACC-001,ITEM-102,Yam Chips & Shito,Starter,17.17,"Yam, Shito Pepper Sauce, Oil",True,Medium
-REST-ACC-001,ITEM-103,Spring Rolls (4 pcs),Starter,21.81,"Cabbage, Carrot, Chicken, Pastry",False,Mild
-REST-ACC-001,ITEM-104,Fried Yam & Pepper,Starter,15.74,"Yam, Red Pepper, Onion, Oil",True,Medium
-REST-ACC-001,ITEM-105,Grilled Tilapia Starter,Starter,47.72,"Tilapia, Spices, Lemon, Tomato",False,Medium
-REST-ACC-001,ITEM-201,Jollof Rice & Chicken,Main Course,57.83,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
-REST-ACC-001,ITEM-202,Waakye & Fish,Main Course,48.77,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
-REST-ACC-001,ITEM-203,Fried Rice & Chicken,Main Course,55.86,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
-REST-ACC-001,ITEM-204,Jollof Rice & Beef,Main Course,60.8,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
-REST-ACC-001,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,36.27,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
-REST-ACC-001,ITEM-301,Fufu & Light Soup,Main Course,63.88,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
-REST-ACC-001,ITEM-302,Fufu & Goat Soup,Main Course,76.94,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
-REST-ACC-001,ITEM-303,Banku & Tilapia,Main Course,66.78,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
-REST-ACC-001,ITEM-304,Kenkey & Fried Fish,Main Course,39.19,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
-REST-ACC-001,ITEM-305,Tuo Zaafi & Soup,Main Course,52.37,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
-REST-ACC-001,ITEM-401,Boiled Plantain,Side,10.32,"Plantain, Salt",True,None
-REST-ACC-001,ITEM-402,Fried Plantain,Side,11.8,"Ripe Plantain, Oil",True,None
-REST-ACC-001,ITEM-403,Coleslaw,Side,8.31,"Cabbage, Carrot, Mayonnaise",True,None
-REST-ACC-001,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,21.43,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
-REST-ACC-001,ITEM-405,Steamed Rice,Side,11.41,Long Grain Rice,True,None
-REST-ACC-001,ITEM-406,Eba (Cassava Flour Dumpling),Side,10.71,"Cassava Flour, Hot Water",True,None
-REST-ACC-001,ITEM-501,FanIce Vanilla,Dessert,5.27,"Milk, Sugar, Vanilla, Ice",True,None
-REST-ACC-001,ITEM-502,FanIce Chocolate,Dessert,5.01,"Milk, Sugar, Cocoa, Ice",True,None
-REST-ACC-001,ITEM-503,Chin Chin,Dessert,9.73,"Flour, Sugar, Coconut, Egg",True,None
-REST-ACC-001,ITEM-504,Bofrot (Puff Puff),Dessert,8.75,"Flour, Sugar, Yeast, Nutmeg",True,None
-REST-ACC-001,ITEM-601,Sobolo (Hibiscus Drink),Beverage,12.01,"Hibiscus Petals, Ginger, Sugar, Water",True,None
-REST-ACC-001,ITEM-602,Fresh Coconut Juice,Beverage,14.46,Fresh Coconut,True,None
-REST-ACC-001,ITEM-603,Club Beer (Bottle),Beverage,19.29,"Water, Barley, Hops, Yeast",True,None
-REST-ACC-001,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.77,"Malted Barley, Water, Hops",True,None
-REST-ACC-001,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.32,"Fermented Maize, Sugar, Lemon",True,None
-REST-ACC-001,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,19.28,"Pineapple, Ginger, Water",True,None
-REST-ACC-002,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.89,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
-REST-ACC-002,ITEM-102,Yam Chips & Shito,Starter,18.55,"Yam, Shito Pepper Sauce, Oil",True,Medium
-REST-ACC-002,ITEM-103,Spring Rolls (4 pcs),Starter,24.11,"Cabbage, Carrot, Chicken, Pastry",False,Mild
-REST-ACC-002,ITEM-104,Fried Yam & Pepper,Starter,16.11,"Yam, Red Pepper, Onion, Oil",True,Medium
-REST-ACC-002,ITEM-105,Grilled Tilapia Starter,Starter,46.48,"Tilapia, Spices, Lemon, Tomato",False,Medium
-REST-ACC-002,ITEM-201,Jollof Rice & Chicken,Main Course,59.09,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
-REST-ACC-002,ITEM-202,Waakye & Fish,Main Course,46.93,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
-REST-ACC-002,ITEM-203,Fried Rice & Chicken,Main Course,62.6,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
-REST-ACC-002,ITEM-204,Jollof Rice & Beef,Main Course,62.2,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
-REST-ACC-002,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,40.12,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
-REST-ACC-002,ITEM-301,Fufu & Light Soup,Main Course,62.2,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
-REST-ACC-002,ITEM-302,Fufu & Goat Soup,Main Course,73.81,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
-REST-ACC-002,ITEM-303,Banku & Tilapia,Main Course,69.54,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
-REST-ACC-002,ITEM-304,Kenkey & Fried Fish,Main Course,38.48,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
-REST-ACC-002,ITEM-305,Tuo Zaafi & Soup,Main Course,49.25,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
-REST-ACC-002,ITEM-401,Boiled Plantain,Side,9.65,"Plantain, Salt",True,None
-REST-ACC-002,ITEM-402,Fried Plantain,Side,11.9,"Ripe Plantain, Oil",True,None
-REST-ACC-002,ITEM-403,Coleslaw,Side,8.36,"Cabbage, Carrot, Mayonnaise",True,None
-REST-ACC-002,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,20.09,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
-REST-ACC-002,ITEM-405,Steamed Rice,Side,12.07,Long Grain Rice,True,None
-REST-ACC-002,ITEM-406,Eba (Cassava Flour Dumpling),Side,9.81,"Cassava Flour, Hot Water",True,None
-REST-ACC-002,ITEM-501,FanIce Vanilla,Dessert,4.95,"Milk, Sugar, Vanilla, Ice",True,None
-REST-ACC-002,ITEM-502,FanIce Chocolate,Dessert,5.45,"Milk, Sugar, Cocoa, Ice",True,None
-REST-ACC-002,ITEM-503,Chin Chin,Dessert,10.47,"Flour, Sugar, Coconut, Egg",True,None
-REST-ACC-002,ITEM-504,Bofrot (Puff Puff),Dessert,8.33,"Flour, Sugar, Yeast, Nutmeg",True,None
-REST-ACC-002,ITEM-601,Sobolo (Hibiscus Drink),Beverage,11.71,"Hibiscus Petals, Ginger, Sugar, Water",True,None
-REST-ACC-002,ITEM-602,Fresh Coconut Juice,Beverage,15.89,Fresh Coconut,True,None
-REST-ACC-002,ITEM-603,Club Beer (Bottle),Beverage,19.49,"Water, Barley, Hops, Yeast",True,None
-REST-ACC-002,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.07,"Malted Barley, Water, Hops",True,None
-REST-ACC-002,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.79,"Fermented Maize, Sugar, Lemon",True,None
-REST-ACC-002,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,18.83,"Pineapple, Ginger, Water",True,None
-REST-ACC-003,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.5,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
-REST-ACC-003,ITEM-102,Yam Chips & Shito,Starter,18.95,"Yam, Shito Pepper Sauce, Oil",True,Medium
-REST-ACC-003,ITEM-103,Spring Rolls (4 pcs),Starter,23.68,"Cabbage, Carrot, Chicken, Pastry",False,Mild
-REST-ACC-003,ITEM-104,Fried Yam & Pepper,Starter,17.06,"Yam, Red Pepper, Onion, Oil",True,Medium
-REST-ACC-003,ITEM-105,Grilled Tilapia Starter,Starter,44.3,"Tilapia, Spices, Lemon, Tomato",False,Medium
-REST-ACC-003,ITEM-201,Jollof Rice & Chicken,Main Course,52.51,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
-REST-ACC-003,ITEM-202,Waakye & Fish,Main Course,44.88,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
-REST-ACC-003,ITEM-203,Fried Rice & Chicken,Main Course,57.43,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
-REST-ACC-003,ITEM-204,Jollof Rice & Beef,Main Course,58.9,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
-REST-ACC-003,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,41.47,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
-REST-ACC-003,ITEM-301,Fufu & Light Soup,Main Course,70.29,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
-REST-ACC-003,ITEM-302,Fufu & Goat Soup,Main Course,74.79,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
-REST-ACC-003,ITEM-303,Banku & Tilapia,Main Course,73.38,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
-REST-ACC-003,ITEM-304,Kenkey & Fried Fish,Main Course,40.37,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
-REST-ACC-003,ITEM-305,Tuo Zaafi & Soup,Main Course,54.36,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
-REST-ACC-003,ITEM-401,Boiled Plantain,Side,10.19,"Plantain, Salt",True,None
-REST-ACC-003,ITEM-402,Fried Plantain,Side,11.88,"Ripe Plantain, Oil",True,None
-REST-ACC-003,ITEM-403,Coleslaw,Side,7.9,"Cabbage, Carrot, Mayonnaise",True,None
-REST-ACC-003,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,20.68,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
-REST-ACC-003,ITEM-405,Steamed Rice,Side,11.87,Long Grain Rice,True,None
-REST-ACC-003,ITEM-406,Eba (Cassava Flour Dumpling),Side,10.38,"Cassava Flour, Hot Water",True,None
+REST-ACC-001,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.88,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
+REST-ACC-001,ITEM-102,Yam Chips & Shito,Starter,18.62,"Yam, Shito Pepper Sauce, Oil",True,Medium
+REST-ACC-001,ITEM-103,Spring Rolls (4 pcs),Starter,21.77,"Cabbage, Carrot, Chicken, Pastry",False,Mild
+REST-ACC-001,ITEM-104,Fried Yam & Pepper,Starter,16.71,"Yam, Red Pepper, Onion, Oil",True,Medium
+REST-ACC-001,ITEM-105,Grilled Tilapia Starter,Starter,48.93,"Tilapia, Spices, Lemon, Tomato",False,Medium
+REST-ACC-001,ITEM-201,Jollof Rice & Chicken,Main Course,59.06,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
+REST-ACC-001,ITEM-202,Waakye & Fish,Main Course,48.95,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
+REST-ACC-001,ITEM-203,Fried Rice & Chicken,Main Course,57.63,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
+REST-ACC-001,ITEM-204,Jollof Rice & Beef,Main Course,65.59,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
+REST-ACC-001,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,39.26,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
+REST-ACC-001,ITEM-301,Fufu & Light Soup,Main Course,61.81,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
+REST-ACC-001,ITEM-302,Fufu & Goat Soup,Main Course,77.02,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
+REST-ACC-001,ITEM-303,Banku & Tilapia,Main Course,69.95,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
+REST-ACC-001,ITEM-304,Kenkey & Fried Fish,Main Course,41.86,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
+REST-ACC-001,ITEM-305,Tuo Zaafi & Soup,Main Course,53.42,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
+REST-ACC-001,ITEM-401,Boiled Plantain,Side,10.54,"Plantain, Salt",True,None
+REST-ACC-001,ITEM-402,Fried Plantain,Side,12.9,"Ripe Plantain, Oil",True,None
+REST-ACC-001,ITEM-403,Coleslaw,Side,8.29,"Cabbage, Carrot, Mayonnaise",True,None
+REST-ACC-001,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,20.59,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
+REST-ACC-001,ITEM-405,Steamed Rice,Side,13.16,Long Grain Rice,True,None
+REST-ACC-001,ITEM-406,Eba (Cassava Flour Dumpling),Side,10.88,"Cassava Flour, Hot Water",True,None
+REST-ACC-001,ITEM-501,FanIce Vanilla,Dessert,5.33,"Milk, Sugar, Vanilla, Ice",True,None
+REST-ACC-001,ITEM-502,FanIce Chocolate,Dessert,5.33,"Milk, Sugar, Cocoa, Ice",True,None
+REST-ACC-001,ITEM-503,Chin Chin,Dessert,10.66,"Flour, Sugar, Coconut, Egg",True,None
+REST-ACC-001,ITEM-504,Bofrot (Puff Puff),Dessert,8.03,"Flour, Sugar, Yeast, Nutmeg",True,None
+REST-ACC-001,ITEM-601,Sobolo (Hibiscus Drink),Beverage,12.25,"Hibiscus Petals, Ginger, Sugar, Water",True,None
+REST-ACC-001,ITEM-602,Fresh Coconut Juice,Beverage,14.61,Fresh Coconut,True,None
+REST-ACC-001,ITEM-603,Club Beer (Bottle),Beverage,20.34,"Water, Barley, Hops, Yeast",True,None
+REST-ACC-001,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.37,"Malted Barley, Water, Hops",True,None
+REST-ACC-001,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.49,"Fermented Maize, Sugar, Lemon",True,None
+REST-ACC-001,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,18.05,"Pineapple, Ginger, Water",True,None
+REST-ACC-002,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.19,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
+REST-ACC-002,ITEM-102,Yam Chips & Shito,Starter,18.78,"Yam, Shito Pepper Sauce, Oil",True,Medium
+REST-ACC-002,ITEM-103,Spring Rolls (4 pcs),Starter,22.0,"Cabbage, Carrot, Chicken, Pastry",False,Mild
+REST-ACC-002,ITEM-104,Fried Yam & Pepper,Starter,16.34,"Yam, Red Pepper, Onion, Oil",True,Medium
+REST-ACC-002,ITEM-105,Grilled Tilapia Starter,Starter,49.49,"Tilapia, Spices, Lemon, Tomato",False,Medium
+REST-ACC-002,ITEM-201,Jollof Rice & Chicken,Main Course,59.94,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
+REST-ACC-002,ITEM-202,Waakye & Fish,Main Course,43.45,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
+REST-ACC-002,ITEM-203,Fried Rice & Chicken,Main Course,60.72,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
+REST-ACC-002,ITEM-204,Jollof Rice & Beef,Main Course,65.97,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
+REST-ACC-002,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,41.53,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
+REST-ACC-002,ITEM-301,Fufu & Light Soup,Main Course,68.5,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
+REST-ACC-002,ITEM-302,Fufu & Goat Soup,Main Course,77.28,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
+REST-ACC-002,ITEM-303,Banku & Tilapia,Main Course,68.18,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
+REST-ACC-002,ITEM-304,Kenkey & Fried Fish,Main Course,41.1,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
+REST-ACC-002,ITEM-305,Tuo Zaafi & Soup,Main Course,50.85,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
+REST-ACC-002,ITEM-401,Boiled Plantain,Side,10.24,"Plantain, Salt",True,None
+REST-ACC-002,ITEM-402,Fried Plantain,Side,13.12,"Ripe Plantain, Oil",True,None
+REST-ACC-002,ITEM-403,Coleslaw,Side,8.28,"Cabbage, Carrot, Mayonnaise",True,None
+REST-ACC-002,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,21.68,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
+REST-ACC-002,ITEM-405,Steamed Rice,Side,11.6,Long Grain Rice,True,None
+REST-ACC-002,ITEM-406,Eba (Cassava Flour Dumpling),Side,10.64,"Cassava Flour, Hot Water",True,None
+REST-ACC-002,ITEM-501,FanIce Vanilla,Dessert,4.91,"Milk, Sugar, Vanilla, Ice",True,None
+REST-ACC-002,ITEM-502,FanIce Chocolate,Dessert,4.86,"Milk, Sugar, Cocoa, Ice",True,None
+REST-ACC-002,ITEM-503,Chin Chin,Dessert,9.73,"Flour, Sugar, Coconut, Egg",True,None
+REST-ACC-002,ITEM-504,Bofrot (Puff Puff),Dessert,8.65,"Flour, Sugar, Yeast, Nutmeg",True,None
+REST-ACC-002,ITEM-601,Sobolo (Hibiscus Drink),Beverage,12.92,"Hibiscus Petals, Ginger, Sugar, Water",True,None
+REST-ACC-002,ITEM-602,Fresh Coconut Juice,Beverage,16.38,Fresh Coconut,True,None
+REST-ACC-002,ITEM-603,Club Beer (Bottle),Beverage,21.29,"Water, Barley, Hops, Yeast",True,None
+REST-ACC-002,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.93,"Malted Barley, Water, Hops",True,None
+REST-ACC-002,ITEM-605,Asana (Fermented Maize Drink),Beverage,7.97,"Fermented Maize, Sugar, Lemon",True,None
+REST-ACC-002,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,19.27,"Pineapple, Ginger, Water",True,None
+REST-ACC-003,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.92,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
+REST-ACC-003,ITEM-102,Yam Chips & Shito,Starter,19.7,"Yam, Shito Pepper Sauce, Oil",True,Medium
+REST-ACC-003,ITEM-103,Spring Rolls (4 pcs),Starter,23.18,"Cabbage, Carrot, Chicken, Pastry",False,Mild
+REST-ACC-003,ITEM-104,Fried Yam & Pepper,Starter,17.3,"Yam, Red Pepper, Onion, Oil",True,Medium
+REST-ACC-003,ITEM-105,Grilled Tilapia Starter,Starter,48.22,"Tilapia, Spices, Lemon, Tomato",False,Medium
+REST-ACC-003,ITEM-201,Jollof Rice & Chicken,Main Course,55.69,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
+REST-ACC-003,ITEM-202,Waakye & Fish,Main Course,49.06,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
+REST-ACC-003,ITEM-203,Fried Rice & Chicken,Main Course,56.07,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
+REST-ACC-003,ITEM-204,Jollof Rice & Beef,Main Course,65.07,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
+REST-ACC-003,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,37.58,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
+REST-ACC-003,ITEM-301,Fufu & Light Soup,Main Course,69.11,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
+REST-ACC-003,ITEM-302,Fufu & Goat Soup,Main Course,78.04,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
+REST-ACC-003,ITEM-303,Banku & Tilapia,Main Course,69.96,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
+REST-ACC-003,ITEM-304,Kenkey & Fried Fish,Main Course,43.24,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
+REST-ACC-003,ITEM-305,Tuo Zaafi & Soup,Main Course,50.35,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
+REST-ACC-003,ITEM-401,Boiled Plantain,Side,9.68,"Plantain, Salt",True,None
+REST-ACC-003,ITEM-402,Fried Plantain,Side,12.38,"Ripe Plantain, Oil",True,None
+REST-ACC-003,ITEM-403,Coleslaw,Side,8.14,"Cabbage, Carrot, Mayonnaise",True,None
+REST-ACC-003,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,19.7,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
+REST-ACC-003,ITEM-405,Steamed Rice,Side,11.56,Long Grain Rice,True,None
+REST-ACC-003,ITEM-406,Eba (Cassava Flour Dumpling),Side,10.61,"Cassava Flour, Hot Water",True,None
 REST-ACC-003,ITEM-501,FanIce Vanilla,Dessert,5.42,"Milk, Sugar, Vanilla, Ice",True,None
-REST-ACC-003,ITEM-502,FanIce Chocolate,Dessert,5.05,"Milk, Sugar, Cocoa, Ice",True,None
-REST-ACC-003,ITEM-503,Chin Chin,Dessert,9.83,"Flour, Sugar, Coconut, Egg",True,None
-REST-ACC-003,ITEM-504,Bofrot (Puff Puff),Dessert,8.8,"Flour, Sugar, Yeast, Nutmeg",True,None
-REST-ACC-003,ITEM-601,Sobolo (Hibiscus Drink),Beverage,12.32,"Hibiscus Petals, Ginger, Sugar, Water",True,None
-REST-ACC-003,ITEM-602,Fresh Coconut Juice,Beverage,14.45,Fresh Coconut,True,None
-REST-ACC-003,ITEM-603,Club Beer (Bottle),Beverage,19.14,"Water, Barley, Hops, Yeast",True,None
-REST-ACC-003,ITEM-604,Malt Drink (Malta Guinness),Beverage,9.66,"Malted Barley, Water, Hops",True,None
-REST-ACC-003,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.35,"Fermented Maize, Sugar, Lemon",True,None
-REST-ACC-003,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,19.24,"Pineapple, Ginger, Water",True,None
-REST-KSI-001,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.2,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
-REST-KSI-001,ITEM-102,Yam Chips & Shito,Starter,17.27,"Yam, Shito Pepper Sauce, Oil",True,Medium
-REST-KSI-001,ITEM-103,Spring Rolls (4 pcs),Starter,22.16,"Cabbage, Carrot, Chicken, Pastry",False,Mild
-REST-KSI-001,ITEM-104,Fried Yam & Pepper,Starter,17.59,"Yam, Red Pepper, Onion, Oil",True,Medium
-REST-KSI-001,ITEM-105,Grilled Tilapia Starter,Starter,46.32,"Tilapia, Spices, Lemon, Tomato",False,Medium
-REST-KSI-001,ITEM-201,Jollof Rice & Chicken,Main Course,60.26,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
-REST-KSI-001,ITEM-202,Waakye & Fish,Main Course,48.56,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
-REST-KSI-001,ITEM-203,Fried Rice & Chicken,Main Course,55.2,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
-REST-KSI-001,ITEM-204,Jollof Rice & Beef,Main Course,63.49,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
-REST-KSI-001,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,39.99,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
-REST-KSI-001,ITEM-301,Fufu & Light Soup,Main Course,66.99,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
-REST-KSI-001,ITEM-302,Fufu & Goat Soup,Main Course,74.25,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
-REST-KSI-001,ITEM-303,Banku & Tilapia,Main Course,73.23,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
-REST-KSI-001,ITEM-304,Kenkey & Fried Fish,Main Course,38.67,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
-REST-KSI-001,ITEM-305,Tuo Zaafi & Soup,Main Course,50.76,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
-REST-KSI-001,ITEM-401,Boiled Plantain,Side,10.18,"Plantain, Salt",True,None
-REST-KSI-001,ITEM-402,Fried Plantain,Side,13.12,"Ripe Plantain, Oil",True,None
-REST-KSI-001,ITEM-403,Coleslaw,Side,8.65,"Cabbage, Carrot, Mayonnaise",True,None
-REST-KSI-001,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,19.79,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
-REST-KSI-001,ITEM-405,Steamed Rice,Side,12.3,Long Grain Rice,True,None
-REST-KSI-001,ITEM-406,Eba (Cassava Flour Dumpling),Side,9.77,"Cassava Flour, Hot Water",True,None
-REST-KSI-001,ITEM-501,FanIce Vanilla,Dessert,5.43,"Milk, Sugar, Vanilla, Ice",True,None
-REST-KSI-001,ITEM-502,FanIce Chocolate,Dessert,5.4,"Milk, Sugar, Cocoa, Ice",True,None
-REST-KSI-001,ITEM-503,Chin Chin,Dessert,9.95,"Flour, Sugar, Coconut, Egg",True,None
-REST-KSI-001,ITEM-504,Bofrot (Puff Puff),Dessert,8.37,"Flour, Sugar, Yeast, Nutmeg",True,None
-REST-KSI-001,ITEM-601,Sobolo (Hibiscus Drink),Beverage,12.5,"Hibiscus Petals, Ginger, Sugar, Water",True,None
-REST-KSI-001,ITEM-602,Fresh Coconut Juice,Beverage,14.59,Fresh Coconut,True,None
-REST-KSI-001,ITEM-603,Club Beer (Bottle),Beverage,21.29,"Water, Barley, Hops, Yeast",True,None
-REST-KSI-001,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.31,"Malted Barley, Water, Hops",True,None
-REST-KSI-001,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.53,"Fermented Maize, Sugar, Lemon",True,None
-REST-KSI-001,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,18.53,"Pineapple, Ginger, Water",True,None
-REST-TKD-001,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,14.25,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
-REST-TKD-001,ITEM-102,Yam Chips & Shito,Starter,17.98,"Yam, Shito Pepper Sauce, Oil",True,Medium
-REST-TKD-001,ITEM-103,Spring Rolls (4 pcs),Starter,20.96,"Cabbage, Carrot, Chicken, Pastry",False,Mild
-REST-TKD-001,ITEM-104,Fried Yam & Pepper,Starter,17.43,"Yam, Red Pepper, Onion, Oil",True,Medium
-REST-TKD-001,ITEM-105,Grilled Tilapia Starter,Starter,48.68,"Tilapia, Spices, Lemon, Tomato",False,Medium
-REST-TKD-001,ITEM-201,Jollof Rice & Chicken,Main Course,59.11,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
-REST-TKD-001,ITEM-202,Waakye & Fish,Main Course,44.83,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
-REST-TKD-001,ITEM-203,Fried Rice & Chicken,Main Course,55.6,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
-REST-TKD-001,ITEM-204,Jollof Rice & Beef,Main Course,64.9,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
-REST-TKD-001,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,41.5,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
-REST-TKD-001,ITEM-301,Fufu & Light Soup,Main Course,62.59,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
-REST-TKD-001,ITEM-302,Fufu & Goat Soup,Main Course,76.72,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
-REST-TKD-001,ITEM-303,Banku & Tilapia,Main Course,67.23,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
-REST-TKD-001,ITEM-304,Kenkey & Fried Fish,Main Course,42.56,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
-REST-TKD-001,ITEM-305,Tuo Zaafi & Soup,Main Course,53.24,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
-REST-TKD-001,ITEM-401,Boiled Plantain,Side,9.69,"Plantain, Salt",True,None
-REST-TKD-001,ITEM-402,Fried Plantain,Side,12.26,"Ripe Plantain, Oil",True,None
-REST-TKD-001,ITEM-403,Coleslaw,Side,8.26,"Cabbage, Carrot, Mayonnaise",True,None
-REST-TKD-001,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,19.8,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
-REST-TKD-001,ITEM-405,Steamed Rice,Side,12.97,Long Grain Rice,True,None
-REST-TKD-001,ITEM-406,Eba (Cassava Flour Dumpling),Side,10.13,"Cassava Flour, Hot Water",True,None
-REST-TKD-001,ITEM-501,FanIce Vanilla,Dessert,4.91,"Milk, Sugar, Vanilla, Ice",True,None
-REST-TKD-001,ITEM-502,FanIce Chocolate,Dessert,5.15,"Milk, Sugar, Cocoa, Ice",True,None
-REST-TKD-001,ITEM-503,Chin Chin,Dessert,10.59,"Flour, Sugar, Coconut, Egg",True,None
-REST-TKD-001,ITEM-504,Bofrot (Puff Puff),Dessert,7.84,"Flour, Sugar, Yeast, Nutmeg",True,None
-REST-TKD-001,ITEM-601,Sobolo (Hibiscus Drink),Beverage,11.96,"Hibiscus Petals, Ginger, Sugar, Water",True,None
-REST-TKD-001,ITEM-602,Fresh Coconut Juice,Beverage,16.49,Fresh Coconut,True,None
-REST-TKD-001,ITEM-603,Club Beer (Bottle),Beverage,20.95,"Water, Barley, Hops, Yeast",True,None
-REST-TKD-001,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.16,"Malted Barley, Water, Hops",True,None
-REST-TKD-001,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.22,"Fermented Maize, Sugar, Lemon",True,None
-REST-TKD-001,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,17.43,"Pineapple, Ginger, Water",True,None
+REST-ACC-003,ITEM-502,FanIce Chocolate,Dessert,4.97,"Milk, Sugar, Cocoa, Ice",True,None
+REST-ACC-003,ITEM-503,Chin Chin,Dessert,10.26,"Flour, Sugar, Coconut, Egg",True,None
+REST-ACC-003,ITEM-504,Bofrot (Puff Puff),Dessert,7.92,"Flour, Sugar, Yeast, Nutmeg",True,None
+REST-ACC-003,ITEM-601,Sobolo (Hibiscus Drink),Beverage,11.77,"Hibiscus Petals, Ginger, Sugar, Water",True,None
+REST-ACC-003,ITEM-602,Fresh Coconut Juice,Beverage,16.17,Fresh Coconut,True,None
+REST-ACC-003,ITEM-603,Club Beer (Bottle),Beverage,19.75,"Water, Barley, Hops, Yeast",True,None
+REST-ACC-003,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.67,"Malted Barley, Water, Hops",True,None
+REST-ACC-003,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.51,"Fermented Maize, Sugar, Lemon",True,None
+REST-ACC-003,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,19.76,"Pineapple, Ginger, Water",True,None
+REST-KSI-001,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.88,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
+REST-KSI-001,ITEM-102,Yam Chips & Shito,Starter,19.4,"Yam, Shito Pepper Sauce, Oil",True,Medium
+REST-KSI-001,ITEM-103,Spring Rolls (4 pcs),Starter,21.24,"Cabbage, Carrot, Chicken, Pastry",False,Mild
+REST-KSI-001,ITEM-104,Fried Yam & Pepper,Starter,16.99,"Yam, Red Pepper, Onion, Oil",True,Medium
+REST-KSI-001,ITEM-105,Grilled Tilapia Starter,Starter,44.9,"Tilapia, Spices, Lemon, Tomato",False,Medium
+REST-KSI-001,ITEM-201,Jollof Rice & Chicken,Main Course,57.93,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
+REST-KSI-001,ITEM-202,Waakye & Fish,Main Course,43.15,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
+REST-KSI-001,ITEM-203,Fried Rice & Chicken,Main Course,63.35,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
+REST-KSI-001,ITEM-204,Jollof Rice & Beef,Main Course,59.09,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
+REST-KSI-001,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,37.85,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
+REST-KSI-001,ITEM-301,Fufu & Light Soup,Main Course,61.82,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
+REST-KSI-001,ITEM-302,Fufu & Goat Soup,Main Course,74.03,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
+REST-KSI-001,ITEM-303,Banku & Tilapia,Main Course,71.34,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
+REST-KSI-001,ITEM-304,Kenkey & Fried Fish,Main Course,41.44,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
+REST-KSI-001,ITEM-305,Tuo Zaafi & Soup,Main Course,53.65,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
+REST-KSI-001,ITEM-401,Boiled Plantain,Side,9.68,"Plantain, Salt",True,None
+REST-KSI-001,ITEM-402,Fried Plantain,Side,11.66,"Ripe Plantain, Oil",True,None
+REST-KSI-001,ITEM-403,Coleslaw,Side,8.47,"Cabbage, Carrot, Mayonnaise",True,None
+REST-KSI-001,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,21.72,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
+REST-KSI-001,ITEM-405,Steamed Rice,Side,12.46,Long Grain Rice,True,None
+REST-KSI-001,ITEM-406,Eba (Cassava Flour Dumpling),Side,10.75,"Cassava Flour, Hot Water",True,None
+REST-KSI-001,ITEM-501,FanIce Vanilla,Dessert,4.78,"Milk, Sugar, Vanilla, Ice",True,None
+REST-KSI-001,ITEM-502,FanIce Chocolate,Dessert,5.33,"Milk, Sugar, Cocoa, Ice",True,None
+REST-KSI-001,ITEM-503,Chin Chin,Dessert,10.24,"Flour, Sugar, Coconut, Egg",True,None
+REST-KSI-001,ITEM-504,Bofrot (Puff Puff),Dessert,7.91,"Flour, Sugar, Yeast, Nutmeg",True,None
+REST-KSI-001,ITEM-601,Sobolo (Hibiscus Drink),Beverage,11.71,"Hibiscus Petals, Ginger, Sugar, Water",True,None
+REST-KSI-001,ITEM-602,Fresh Coconut Juice,Beverage,14.68,Fresh Coconut,True,None
+REST-KSI-001,ITEM-603,Club Beer (Bottle),Beverage,19.66,"Water, Barley, Hops, Yeast",True,None
+REST-KSI-001,ITEM-604,Malt Drink (Malta Guinness),Beverage,9.84,"Malted Barley, Water, Hops",True,None
+REST-KSI-001,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.17,"Fermented Maize, Sugar, Lemon",True,None
+REST-KSI-001,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,19.67,"Pineapple, Ginger, Water",True,None
+REST-TKD-001,ITEM-101,Kelewele (Spiced Fried Plantain),Starter,15.35,"Ripe Plantain, Ginger, Chilli, Spices",True,Hot
+REST-TKD-001,ITEM-102,Yam Chips & Shito,Starter,17.29,"Yam, Shito Pepper Sauce, Oil",True,Medium
+REST-TKD-001,ITEM-103,Spring Rolls (4 pcs),Starter,23.48,"Cabbage, Carrot, Chicken, Pastry",False,Mild
+REST-TKD-001,ITEM-104,Fried Yam & Pepper,Starter,15.76,"Yam, Red Pepper, Onion, Oil",True,Medium
+REST-TKD-001,ITEM-105,Grilled Tilapia Starter,Starter,46.78,"Tilapia, Spices, Lemon, Tomato",False,Medium
+REST-TKD-001,ITEM-201,Jollof Rice & Chicken,Main Course,53.05,"Long Grain Rice, Tomato, Onion, Whole Chicken",False,Medium
+REST-TKD-001,ITEM-202,Waakye & Fish,Main Course,45.19,"Rice, Black-eyed Peas, Dried Fish, Shito",False,Medium
+REST-TKD-001,ITEM-203,Fried Rice & Chicken,Main Course,63.39,"Long Grain Rice, Vegetables, Chicken, Soy Sauce",False,Mild
+REST-TKD-001,ITEM-204,Jollof Rice & Beef,Main Course,64.47,"Long Grain Rice, Tomato, Onion, Beef",False,Medium
+REST-TKD-001,ITEM-205,Red Red (Bean Stew & Plantain),Main Course,39.96,"Black-eyed Peas, Palm Oil, Plantain, Onion",True,Mild
+REST-TKD-001,ITEM-301,Fufu & Light Soup,Main Course,70.92,"Cassava, Plantain, Tomato, Pepper, Chicken",False,Hot
+REST-TKD-001,ITEM-302,Fufu & Goat Soup,Main Course,78.47,"Cassava, Plantain, Goat Meat, Tomato, Pepper",False,Hot
+REST-TKD-001,ITEM-303,Banku & Tilapia,Main Course,67.43,"Fermented Corn, Cassava Dough, Whole Tilapia, Pepper",False,Hot
+REST-TKD-001,ITEM-304,Kenkey & Fried Fish,Main Course,42.39,"Fermented Corn, Fried Fish, Pepper Sauce, Onion",False,Hot
+REST-TKD-001,ITEM-305,Tuo Zaafi & Soup,Main Course,48.03,"Millet, Maize, Ayoyo Soup, Dried Fish",False,Medium
+REST-TKD-001,ITEM-401,Boiled Plantain,Side,10.83,"Plantain, Salt",True,None
+REST-TKD-001,ITEM-402,Fried Plantain,Side,12.94,"Ripe Plantain, Oil",True,None
+REST-TKD-001,ITEM-403,Coleslaw,Side,8.01,"Cabbage, Carrot, Mayonnaise",True,None
+REST-TKD-001,ITEM-404,Ampesi (Boiled Yam & Kontomire),Side,21.54,"Yam, Cocoyam Leaves, Smoked Fish",False,Mild
+REST-TKD-001,ITEM-405,Steamed Rice,Side,12.4,Long Grain Rice,True,None
+REST-TKD-001,ITEM-406,Eba (Cassava Flour Dumpling),Side,9.98,"Cassava Flour, Hot Water",True,None
+REST-TKD-001,ITEM-501,FanIce Vanilla,Dessert,4.88,"Milk, Sugar, Vanilla, Ice",True,None
+REST-TKD-001,ITEM-502,FanIce Chocolate,Dessert,5.41,"Milk, Sugar, Cocoa, Ice",True,None
+REST-TKD-001,ITEM-503,Chin Chin,Dessert,10.79,"Flour, Sugar, Coconut, Egg",True,None
+REST-TKD-001,ITEM-504,Bofrot (Puff Puff),Dessert,8.77,"Flour, Sugar, Yeast, Nutmeg",True,None
+REST-TKD-001,ITEM-601,Sobolo (Hibiscus Drink),Beverage,11.56,"Hibiscus Petals, Ginger, Sugar, Water",True,None
+REST-TKD-001,ITEM-602,Fresh Coconut Juice,Beverage,16.27,Fresh Coconut,True,None
+REST-TKD-001,ITEM-603,Club Beer (Bottle),Beverage,21.02,"Water, Barley, Hops, Yeast",True,None
+REST-TKD-001,ITEM-604,Malt Drink (Malta Guinness),Beverage,10.82,"Malted Barley, Water, Hops",True,None
+REST-TKD-001,ITEM-605,Asana (Fermented Maize Drink),Beverage,8.48,"Fermented Maize, Sugar, Lemon",True,None
+REST-TKD-001,ITEM-606,Fresh Fruit Juice (Pineapple),Beverage,17.97,"Pineapple, Ginger, Water",True,None
