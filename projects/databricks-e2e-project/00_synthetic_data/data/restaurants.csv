@@ -1,0 +1,6 @@
+restaurant_id,name,city,country,address,opening_date,phone
+REST-ACC-001,Papaye Fast Foods - Osu,Accra,Ghana,"Oxford Street, Osu, Accra",2023-01-15,+233-30-276-1234
+REST-ACC-002,Papaye Fast Foods - Accra Mall,Accra,Ghana,"Accra Mall, Spintex Road, Accra",2023-06-20,+233-30-276-2345
+REST-ACC-003,Papaye Fast Foods - Airport City,Accra,Ghana,"Liberation Road, Airport City, Accra",2024-03-10,+233-30-276-3456
+REST-KSI-001,Papaye Fast Foods - Kumasi Adum,Kumasi,Ghana,"Adum Commercial Area, Kumasi",2023-09-05,+233-32-202-4567
+REST-TKD-001,Papaye Fast Foods - Takoradi,Takoradi,Ghana,"Market Circle, Takoradi, Western Region",2024-02-14,+233-31-202-5678
