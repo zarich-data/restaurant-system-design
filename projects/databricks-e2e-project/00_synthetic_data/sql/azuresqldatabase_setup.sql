@@ -105,5 +105,24 @@ EXEC sys.sp_cdc_enable_table
 GO;
 
 EXEC dbo.lakeflowFixPermissions
-    @User = 'databricksghanaUserAdmin',
+    @User = 'databrickse2eprojUserAdmin',
     @Tables = 'ALL';
+
+EXEC dbo.lakeflowSetupChangeTracking
+    @Tables = 'ALL',
+    @User = 'your_user';
+
+-- Enable CDC on specific tables
+EXEC dbo.lakeflowSetupChangeDataCapture
+    @Tables = 'ALL',
+    @User = 'your_password';
+
+---------------
+-- CDC Commands
+---------------
+update customers
+set city='Abu Dhabi'
+where customer_id='CUST-10000';
+
+insert into dbo.menu_items (restaurant_id, item_id, name, category, price, ingredients, is_vegetarian, spice_level)
+values ('REST-AUH-001','ITEM-999','Samosa (2 pcs)','Starter',18.49,'Potato, Peas, Spices, Pastry',1,'Medium');
